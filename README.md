@@ -7,8 +7,7 @@ An embedded systems project that uses an **Arduino**, **HX711 Load Cell Amplifie
 ## Project Preview
 
 ### Photo
-![Arduino Digital Weighing Scale](project-photo1.jpeg
-)
+![Arduino Digital Weighing Scale]( project-photo1.jpeg )
 
 ### Demo Video
 [Watch Project Demo Video](demo/project-video2.mp4)
@@ -25,7 +24,7 @@ An embedded systems project that uses an **Arduino**, **HX711 Load Cell Amplifie
 
 ## Hardware Components
 - Arduino Uno / Nano (or compatible board)
-- Load Cell (e.g., 1kg / 5kg / 10kg strain gauge load cell)
+- Load Cell (e.g., 100g / 500g / 1000g strain gauge load cell)
 - HX711 24-bit Load Cell Amplifier Module
 - 0.96" SSD1306 OLED Display (128×64, I2C)
 - Push Button (for Tare / Reset)
