@@ -7,7 +7,7 @@ An embedded systems project that uses an **Arduino**, **HX711 Load Cell Amplifie
 ## Project Preview
 
 ### Photo
-![Arduino Digital Weighing Scale](images/project-photo1.jpeg)
+![Arduino Digital Weighing Scale](project-photo1.jpeg)
 
 ### Demo Video
 [Watch Project Demo Video](demo/project-video2.mp4)
